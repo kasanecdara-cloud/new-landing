@@ -1,0 +1,1370 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Прорыв в продажах — онлайн мастер-класс Алексея Мазура</title>
+  <meta name="description" content="Онлайн мастер-класс по продажам для экспертов и предпринимателей. Разбор встреч, возражений и конкретные инструменты за 990 ₽.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Прорыв в продажах — онлайн мастер-класс">
+  <meta property="og:description" content="Разберём, где именно ты теряешь сделку, и что изменить уже на следующей встрече.">
+    <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Прорыв в продажах — онлайн мастер-класс">
+  <meta name="twitter:description" content="Конкретные инструменты, реальные ситуации и разбор возражений без воды.">
+      <style>
+    :root {
+      --paper: #f4f0e9;
+      --ink: #1d2022;
+      --muted: #666862;
+      --coral: #e95540;
+      --coral-dark: #be3c2e;
+      --cream: #e7dfd2;
+      --line: #d5cdc2;
+      --white: #fffdf9;
+      --max: 1180px;
+      --shadow: 0 18px 50px rgba(40, 34, 27, .14);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.55;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    summary:focus-visible {
+      outline: 3px solid var(--coral);
+      outline-offset: 4px;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .wrap {
+      width: min(calc(100% - 48px), var(--max));
+      margin: 0 auto;
+    }
+
+    .topbar {
+      padding: 22px 0;
+      border-bottom: 1px solid rgba(30, 32, 36, .12);
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: .05em;
+      text-transform: uppercase;
+    }
+
+    .brand-mark {
+      width: 30px;
+      height: 30px;
+      display: grid;
+      place-items: center;
+      color: var(--white);
+      background: var(--coral);
+      font-weight: 900;
+    }
+
+    .nav {
+      display: flex;
+      gap: 24px;
+      align-items: center;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .nav a:hover {
+      color: var(--coral-dark);
+    }
+
+    .menu-toggle {
+      display: none;
+      min-width: 44px;
+      min-height: 44px;
+      color: var(--ink);
+      background: transparent;
+      border: 1px solid var(--line);
+      font: inherit;
+      font-size: 20px;
+      cursor: pointer;
+    }
+
+    .hero {
+      padding: 76px 0 92px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(310px, .72fr);
+      gap: 68px;
+      align-items: center;
+    }
+
+    .eyebrow,
+    .section-label {
+      margin: 0 0 20px;
+      color: var(--coral-dark);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+
+    h1,
+    h2,
+    h3,
+    p {
+      margin-top: 0;
+    }
+
+    h1 {
+      max-width: 720px;
+      margin-bottom: 28px;
+      font-size: clamp(44px, 6.3vw, 82px);
+      line-height: .98;
+      letter-spacing: -.065em;
+      font-weight: 900;
+    }
+
+    .hero-copy {
+      max-width: 560px;
+      color: var(--muted);
+      font-size: 20px;
+      line-height: 1.45;
+    }
+
+    .hero-aside {
+      position: relative;
+    }
+
+    .hero-image {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      object-position: center 18%;
+      filter: saturate(.82) contrast(1.04);
+    }
+
+    .hero-caption {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 18px;
+      align-items: end;
+      padding: 17px 0 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero-caption strong {
+      display: block;
+      margin-bottom: 5px;
+      font-size: 15px;
+    }
+
+    .hero-caption p {
+      max-width: 390px;
+      margin-bottom: 15px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .hero-number {
+      margin-bottom: 15px;
+      color: var(--coral);
+      font-size: 36px;
+      line-height: 1;
+      font-weight: 900;
+      letter-spacing: -.08em;
+    }
+
+    .cta-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin-top: 34px;
+    }
+
+    .button {
+      display: inline-flex;
+      min-height: 54px;
+      align-items: center;
+      justify-content: center;
+      padding: 0 25px;
+      color: var(--white);
+      background: var(--coral);
+      border: 0;
+      border-radius: 2px;
+      font: inherit;
+      font-weight: 800;
+      cursor: pointer;
+      transition: background .2s ease, transform .2s ease;
+    }
+
+    .button:hover {
+      background: var(--coral-dark);
+      transform: translateY(-2px);
+    }
+
+    .button.secondary {
+      color: var(--ink);
+      background: transparent;
+      border: 1px solid var(--ink);
+    }
+
+    .button.secondary:hover {
+      color: var(--white);
+      background: var(--ink);
+    }
+
+    .hero-note {
+      margin: 14px 0 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    section {
+      padding: 100px 0;
+    }
+
+    .section-head {
+      max-width: 690px;
+      margin-bottom: 44px;
+    }
+
+    h2 {
+      margin-bottom: 18px;
+      font-size: clamp(34px, 5vw, 60px);
+      line-height: 1.02;
+      letter-spacing: -.05em;
+    }
+
+    h3 {
+      margin-bottom: 12px;
+      font-size: 21px;
+      line-height: 1.15;
+    }
+
+    .lead {
+      color: var(--muted);
+      font-size: 18px;
+    }
+
+    .problem {
+      color: var(--white);
+      background: var(--ink);
+    }
+
+    .problem .section-label {
+      color: #ff9b89;
+    }
+
+    .problem-grid {
+      display: grid;
+      grid-template-columns: .75fr 1.25fr;
+      gap: 80px;
+      align-items: start;
+    }
+
+    .problem-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      border-top: 1px solid rgba(255,255,255,.2);
+    }
+
+    .problem-list li {
+      display: grid;
+      grid-template-columns: 34px 1fr;
+      gap: 14px;
+      padding: 20px 0;
+      border-bottom: 1px solid rgba(255,255,255,.2);
+      color: #e8e5df;
+    }
+
+    .problem-list li::before {
+      content: "—";
+      color: #ff9b89;
+      font-weight: 900;
+    }
+
+    .problem-result {
+      margin-top: 30px;
+      color: #ffb2a5;
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .why {
+      background: var(--cream);
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: .8fr 1.2fr;
+      gap: 80px;
+      align-items: start;
+    }
+
+    .why-copy {
+      max-width: 650px;
+      color: var(--muted);
+      font-size: 18px;
+    }
+
+    .why-copy p + p {
+      margin-top: 22px;
+    }
+
+    .pullquote {
+      margin: 34px 0 0;
+      padding: 34px;
+      border-left: 6px solid var(--coral);
+      color: var(--ink);
+      background: var(--white);
+      font-size: 28px;
+      line-height: 1.16;
+      letter-spacing: -.03em;
+    }
+
+    .program-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      border-top: 1px solid var(--line);
+    }
+
+    .program-item {
+      display: grid;
+      grid-template-columns: 70px 1fr;
+      gap: 24px;
+      padding: 25px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .program-number {
+      color: var(--coral);
+      font-size: 25px;
+      font-weight: 900;
+    }
+
+    .program-item p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .program-note {
+      margin-top: 25px;
+      color: var(--coral-dark);
+      font-weight: 800;
+    }
+
+    .speaker {
+      background: var(--white);
+    }
+
+    .speaker-grid {
+      display: grid;
+      grid-template-columns: .82fr 1.18fr;
+      gap: 80px;
+      align-items: center;
+    }
+
+    .speaker-photo {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      object-position: center 20%;
+      filter: saturate(.8);
+    }
+
+    .speaker-intro {
+      margin-top: 16px;
+      padding: 28px 30px;
+      color: var(--white);
+      background: var(--coral);
+    }
+
+    .speaker-intro .section-label {
+      margin-bottom: 14px;
+      color: #ffd3cb;
+    }
+
+    .speaker-name {
+      margin-bottom: 16px;
+      font-size: clamp(36px, 5vw, 58px);
+      line-height: 1;
+      letter-spacing: -.05em;
+    }
+
+    .speaker-role {
+      margin: 0;
+      font-size: 18px;
+    }
+
+    .speaker-copy {
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    .facts {
+      margin: 28px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .facts li {
+      padding: 13px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .facts li:last-child {
+      border-bottom: 1px solid var(--line);
+    }
+
+    .quote {
+      margin: 34px 0 0;
+      color: var(--ink);
+      font-size: 22px;
+      font-weight: 800;
+      line-height: 1.25;
+    }
+
+    .format {
+      background: var(--paper);
+    }
+
+    .format-layout {
+      display: grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap: 70px;
+      align-items: start;
+    }
+
+    .format-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      background: var(--line);
+      border: 1px solid var(--line);
+    }
+
+    .format-list li {
+      min-height: 150px;
+      padding: 25px;
+      background: var(--paper);
+    }
+
+    .format-list strong {
+      display: block;
+      margin-bottom: 8px;
+      color: var(--coral-dark);
+      font-size: 13px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .format-list span {
+      font-size: 21px;
+      font-weight: 800;
+      line-height: 1.15;
+    }
+
+    .format-side {
+      padding-top: 8px;
+      color: var(--muted);
+      font-size: 18px;
+    }
+
+    .format-side strong {
+      color: var(--ink);
+    }
+
+    .testimonials {
+      background: var(--cream);
+    }
+
+    .testimonial-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .testimonial {
+      margin: 0;
+      padding: 34px;
+      background: var(--white);
+      border-top: 4px solid var(--coral);
+    }
+
+    .testimonial p {
+      margin-bottom: 26px;
+      font-size: 21px;
+      line-height: 1.3;
+    }
+
+    .testimonial cite {
+      color: var(--muted);
+      font-style: normal;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .price {
+      color: var(--white);
+      background: var(--coral);
+    }
+
+    .price .section-label {
+      color: #ffd3cb;
+    }
+
+    .price-layout {
+      display: grid;
+      grid-template-columns: 1fr .9fr;
+      gap: 90px;
+      align-items: end;
+    }
+
+    .price-value {
+      margin: 24px 0 26px;
+      font-size: clamp(70px, 11vw, 148px);
+      line-height: .8;
+      letter-spacing: -.09em;
+      font-weight: 900;
+    }
+
+    .price-copy {
+      color: #ffe6df;
+      font-size: 18px;
+    }
+
+    .price .button {
+      color: var(--ink);
+      background: var(--white);
+    }
+
+    .price .button:hover {
+      color: var(--white);
+      background: var(--ink);
+    }
+
+    .price-side {
+      padding-left: 30px;
+      color: #ffe6df;
+      border-left: 1px solid rgba(255,255,255,.35);
+    }
+
+    .price-side strong {
+      display: block;
+      margin-bottom: 14px;
+      color: var(--white);
+      font-size: 24px;
+    }
+
+    .faq {
+      background: var(--white);
+    }
+
+    .faq-list {
+      max-width: 850px;
+      border-top: 1px solid var(--line);
+    }
+
+    details {
+      border-bottom: 1px solid var(--line);
+    }
+
+    summary {
+      position: relative;
+      padding: 23px 45px 23px 0;
+      color: var(--ink);
+      font-size: 20px;
+      font-weight: 800;
+      cursor: pointer;
+      list-style: none;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary::after {
+      content: "+";
+      position: absolute;
+      top: 17px;
+      right: 0;
+      color: var(--coral);
+      font-size: 28px;
+      font-weight: 400;
+    }
+
+    details[open] summary::after {
+      content: "−";
+    }
+
+    details p {
+      max-width: 760px;
+      padding: 0 45px 24px 0;
+      margin-bottom: 0;
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    .final {
+      padding: 110px 0 125px;
+      color: var(--white);
+      background: var(--ink);
+    }
+
+    .final-inner {
+      display: grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap: 80px;
+      align-items: end;
+    }
+
+    .final h2 {
+      max-width: 750px;
+      margin-bottom: 24px;
+    }
+
+    .final p {
+      max-width: 620px;
+      color: #c7c4be;
+      font-size: 18px;
+    }
+
+    .final-side {
+      padding-left: 30px;
+      border-left: 1px solid rgba(255,255,255,.25);
+    }
+
+    .footer {
+      padding: 25px 0;
+      color: #99958e;
+      background: var(--ink);
+      border-top: 1px solid rgba(255,255,255,.15);
+      font-size: 13px;
+    }
+
+    .modal {
+      position: fixed;
+      inset: 0;
+      z-index: 10;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background: rgba(20, 19, 18, .72);
+    }
+
+    .modal.is-open {
+      display: flex;
+    }
+
+    .modal-card {
+      position: relative;
+      width: min(100%, 560px);
+      max-height: calc(100vh - 40px);
+      overflow-y: auto;
+      padding: 38px;
+      background: var(--white);
+      box-shadow: var(--shadow);
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 13px;
+      right: 16px;
+      width: 38px;
+      height: 38px;
+      color: var(--ink);
+      background: transparent;
+      border: 0;
+      font-size: 28px;
+      cursor: pointer;
+    }
+
+    .modal h2 {
+      margin-bottom: 10px;
+      font-size: 34px;
+    }
+
+    .modal-intro {
+      margin-bottom: 25px;
+      color: var(--muted);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .field {
+      display: grid;
+      gap: 7px;
+    }
+
+    .field.full {
+      grid-column: 1 / -1;
+    }
+
+    label {
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    input {
+      width: 100%;
+      min-height: 48px;
+      padding: 0 13px;
+      color: var(--ink);
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 0;
+      font: inherit;
+    }
+
+    .form-note {
+      margin: 18px 0;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.45;
+    }
+
+    .form-error {
+      min-height: 20px;
+      margin: 10px 0 0;
+      color: var(--coral-dark);
+      font-size: 13px;
+    }
+
+    .modal .button {
+      width: 100%;
+      margin-top: 6px;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid,
+      .problem-grid,
+      .why-grid,
+      .speaker-grid,
+      .format-layout,
+      .price-layout,
+      .final-inner {
+        grid-template-columns: 1fr;
+        gap: 42px;
+      }
+
+      .hero-aside {
+        max-width: 520px;
+      }
+
+      .speaker-photo {
+        max-width: 520px;
+      }
+
+      .price-side,
+      .final-side {
+        padding-left: 0;
+        border-left: 0;
+      }
+    }
+
+    @media (max-width: 800px) {
+      .wrap {
+        width: min(calc(100% - 34px), var(--max));
+      }
+
+      .topbar {
+        padding: 17px 0;
+      }
+
+      .menu-toggle {
+        display: inline-grid;
+        place-items: center;
+      }
+
+      .nav {
+        position: absolute;
+        top: 74px;
+        right: 17px;
+        left: 17px;
+        z-index: 5;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 8px 0;
+        background: var(--white);
+        border: 1px solid var(--line);
+        box-shadow: var(--shadow);
+      }
+
+      .nav.is-open {
+        display: flex;
+      }
+
+      .nav a {
+        padding: 14px 18px;
+      }
+
+      .hero {
+        padding: 55px 0 70px;
+      }
+
+      h1 {
+        font-size: clamp(44px, 13vw, 70px);
+      }
+
+      .hero-copy {
+        font-size: 18px;
+      }
+
+      section {
+        padding: 70px 0;
+      }
+
+      .problem-grid {
+        gap: 25px;
+      }
+
+      .pullquote {
+        padding: 25px;
+        font-size: 24px;
+      }
+
+      .speaker-intro {
+        padding: 30px;
+      }
+
+      .format-list {
+        grid-template-columns: 1fr;
+      }
+
+      .testimonial-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .price-value {
+        font-size: 88px;
+      }
+
+      .modal-card {
+        padding: 30px 22px 24px;
+      }
+    }
+
+    @media (max-width: 500px) {
+      .hero-caption {
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+
+      .hero-number {
+        margin-top: 2px;
+      }
+
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .field.full {
+        grid-column: auto;
+      }
+
+      .cta-row {
+        align-items: stretch;
+        flex-direction: column;
+      }
+
+      .cta-row .button {
+        width: 100%;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+      }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Это тренинг по продажам?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Нет. Это мастер-класс. Один вечер. Конкретные инструменты и разборы. Без длинных лекций."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "У меня нет опыта в продажах. Подойдёт?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Да. Если ты эксперт, который хочет продавать спокойно и уверенно — это для тебя."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Будет ли запись?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Нет. Это живая работа. Запись убивает глубину."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Можно оплатить позже?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Место закрепляется после оплаты. Если хочешь забронировать — заполни анкету и перейди к оплате."
+        }
+      }
+    ]
+  }
+  </script>
+<link rel="icon" type="image/x-icon" href="favicon/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
+<link rel="manifest" href="favicon/site.webmanifest">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top" aria-label="Прорыв в продажах — на главную">
+        <span class="brand-mark">П</span>
+        <span>Прорыв<br>в продажах</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav">☰</button>
+
+      <nav class="nav" id="main-nav" aria-label="Основная навигация">
+        <a href="#program">Программа</a>
+        <a href="#speaker">Ведущий</a>
+        <a href="#faq">Вопросы</a>
+        <a href="#price">Стоимость</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Онлайн мастер-класс по продажам</p>
+          <h1>Ты проводишь встречи, а в ответ слышишь «я подумаю».</h1>
+          <p class="hero-copy">Разберём, где именно ты теряешь сделку. Конкретные инструменты, разбор реальных ситуаций, без воды.</p>
+          <div class="cta-row">
+            <a class="button" href="#signup" data-cta="hero">Забронировать место за 990 ₽</a>
+          </div>
+          <p class="hero-note">Онлайн · 2,5–3 часа · Осталось 4 места из 12</p>
+        </div>
+
+        <aside class="hero-aside">
+          <img class="hero-image" src="assets/images/attachment-1.jpg" alt="Алексей Мазур выступает на сцене с микрофоном">
+          <div class="hero-caption">
+            <div>
+              <strong>Главный вопрос мастер-класса</strong>
+              <p>Что происходит на встрече между «мне интересно» и «я оплачу» — и в какой момент сделка перестаёт двигаться?</p>
+            </div>
+            <span class="hero-number">01</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="problem" id="problem">
+      <div class="wrap problem-grid">
+        <div class="section-head">
+          <p class="section-label">Узнаёшь себя?</p>
+          <h2>Это про тебя, если...</h2>
+        </div>
+        <div>
+          <ul class="problem-list">
+            <li>Ты делаешь много: посты, рилсы, обучения, созвоны, мероприятия. А результата, которого хочется, нет.</li>
+            <li>Клиент задаёт вопросы, кивает, соглашается. А в конце — «я подумаю». И пропадает.</li>
+            <li>Называешь цену и начинаешь оправдываться, хотя знаешь, что услуга стоит этих денег.</li>
+            <li>Боишься показаться навязчивым. Поэтому не дожимаешь и теряешь сделки.</li>
+            <li>Проводишь встречи, но не понимаешь, на каком именно этапе клиент решил не покупать.</li>
+          </ul>
+          <p class="problem-result">Если узнал себя хотя бы в двух пунктах — этот МК для тебя.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="why" id="why">
+      <div class="wrap why-grid">
+        <div class="section-head">
+          <p class="section-label">Не очередное обучение</p>
+          <h2>Знания сами по себе не закрывают сделки.</h2>
+        </div>
+        <div class="why-copy">
+          <p>Ты уже проходил курсы. Знаешь скрипты, воронки и техники закрытия. Делаешь много действий — посты, рилсы, созвоны, обучения. И всё равно сливаешь встречи.</p>
+          <p>Потому что обучение даёт знание. А знание без практики и без работы с головой — просто заметки в телефоне. Количество действий не равно результату.</p>
+          <p>На этом МК не будет лекции на три часа. Мы разберём конкретные ситуации, конкретные возражения и конкретные фразы, которые ты применишь уже на следующей встрече.</p>
+          <blockquote class="pullquote">Не «стало чуть лучше». А прорыв в продажах.</blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section id="program">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-label">Содержание</p>
+          <h2>Программа</h2>
+          <p class="lead">Пять точек, в которых чаще всего слетает продажа — и что с ними делать.</p>
+        </div>
+
+        <ol class="program-list">
+          <li class="program-item">
+            <span class="program-number">01</span>
+            <div>
+              <h3>Структура продающей встречи</h3>
+              <p>Шаги, которые ведут клиента от «интересно» до «оплачено». Где ты теряешь контроль и как его вернуть.</p>
+            </div>
+          </li>
+          <li class="program-item">
+            <span class="program-number">02</span>
+            <div>
+              <h3>«Я подумаю» — что делать в этот момент</h3>
+              <p>Почему это не возражение, а отговорка. И как перевести её в настоящую причину, с которой можно работать.</p>
+            </div>
+          </li>
+          <li class="program-item">
+            <span class="program-number">03</span>
+            <div>
+              <h3>Как называть цену и не оправдываться</h3>
+              <p>Почему клиент считывает твою неуверенность раньше, чем ты открываешь рот, и что изменить.</p>
+            </div>
+          </li>
+          <li class="program-item">
+            <span class="program-number">04</span>
+            <div>
+              <h3>Ошибки, которые убивают сделку</h3>
+              <p>Разберём реальные ситуации участников и покажем, где именно слетает продажа.</p>
+            </div>
+          </li>
+          <li class="program-item">
+            <span class="program-number">05</span>
+            <div>
+              <h3>Как перестать бегать по кругу</h3>
+              <p>Почему много действий не дают результата и что изменить, чтобы каждое действие вело к сделке.</p>
+            </div>
+          </li>
+        </ol>
+
+        <p class="program-note">Будут живые разборы. Можно принести свою ситуацию — разберём.</p>
+      </div>
+    </section>
+
+    <section class="speaker" id="speaker">
+      <div class="wrap speaker-grid">
+        <div>
+          <img class="speaker-photo" src="assets/images/attachment-2.jpg" alt="Алексей Мазур проводит выступление с микрофоном">
+          <div class="speaker-intro">
+            <p class="section-label">Кто ведёт</p>
+            <h2 class="speaker-name">Алексей<br>Мазур</h2>
+            <p class="speaker-role">Предприниматель, эксперт по продажам.<br>Магистр психологии.</p>
+          </div>
+        </div>
+
+        <div class="speaker-copy">
+          <p>15 лет в продажах и бизнесе. Прошёл взлёты, падения и банкротство. Работал с экспертами помогающих профессий: психологами, коучами, консультантами.</p>
+          <ul class="facts">
+            <li>Спикер и партнёр Сбербанка, университетов МСП и «Синергии».</li>
+            <li>Наставник бизнес-клуба «Терра».</li>
+            <li>Эксперт на Первом канале.</li>
+            <li>Автор Telegram-канала «Честно о продажах».</li>
+          </ul>
+          <p class="quote">«Я не учу продавать. Я помогаю убрать то, что мешает тебе продавать, хотя ты всё умеешь».</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="format" id="format">
+      <div class="wrap format-layout">
+        <div>
+          <div class="section-head">
+            <p class="section-label">Организация</p>
+            <h2>Как всё будет</h2>
+          </div>
+
+          <ul class="format-list">
+            <li><strong>Формат</strong><span>Онлайн</span></li>
+            <li><strong>Длительность</strong><span>2,5–3 часа</span></li>
+            <li><strong>Группа</strong><span>12 мест</span></li>
+            <li><strong>Запись</strong><span>Нет. Живая работа.</span></li>
+          </ul>
+        </div>
+
+        <div class="format-side">
+          <p><strong>Почему всего 12 мест?</strong></p>
+          <p>Чтобы была живая работа, а не вебинар на 100 человек. Ты сможешь задать вопрос, принести свою ситуацию и получить разбор.</p>
+          <p>Записи не будет: запись убивает глубину включения в процесс.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials" id="reviews">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-label">После разбора</p>
+          <h2>Что меняется в разговоре с клиентом</h2>
+        </div>
+
+        <div class="testimonial-grid">
+          <blockquote class="testimonial">
+            <p>«Я впервые увидела, что клиент не “дорогой”, а просто не понял ценность. После разбора перестала оправдываться за цену.»</p>
+            <cite>Марина, психолог</cite>
+          </blockquote>
+          <blockquote class="testimonial">
+            <p>«Самое полезное — не скрипты, а понимание, в какой момент я сама отпускаю сделку. Теперь я замечаю это прямо во время встречи.»</p>
+            <cite>Дмитрий, консультант</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="price" id="price">
+      <div class="wrap price-layout">
+        <div>
+          <p class="section-label">Участие</p>
+          <h2>Стоимость участия</h2>
+          <div class="price-value">990 ₽</div>
+          <p class="price-copy">Место закрепляется после оплаты.</p>
+          <div class="cta-row">
+            <a class="button" href="#signup" data-cta="price">Забронировать место</a>
+          </div>
+        </div>
+
+        <div class="price-side">
+          <strong>Почему не бесплатно?</strong>
+          <p>Бесплатное не работает. Когда человек платит — он включается. А мне важно, чтобы ты ушёл с инструментами, а не с ощущением «посидел, послушал».</p>
+          <p>И нет, это не воронка. МК — самостоятельный продукт. Ты получишь конкретные техники и сможешь применить их на следующей же встрече.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq" id="faq">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-label">Без лишнего</p>
+          <h2>Частые вопросы</h2>
+        </div>
+
+        <div class="faq-list">
+          <details>
+            <summary>Это тренинг по продажам?</summary>
+            <p>Нет. Это мастер-класс. Один вечер. Конкретные инструменты и разборы. Без длинных лекций.</p>
+          </details>
+          <details>
+            <summary>У меня нет опыта в продажах. Подойдёт?</summary>
+            <p>Да. Если ты эксперт, который хочет продавать спокойно и уверенно — это для тебя.</p>
+          </details>
+          <details>
+            <summary>Будет ли запись?</summary>
+            <p>Нет. Это живая работа. Запись убивает глубину.</p>
+          </details>
+          <details>
+            <summary>Можно оплатить позже?</summary>
+            <p>Место закрепляется после оплаты. Если хочешь забронировать — заполни анкету и перейди к оплате.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="final">
+      <div class="wrap final-inner">
+        <div>
+          <p class="section-label">Следующий шаг</p>
+          <h2>Ты можешь продолжать бегать по кругу. А можешь разобраться, где именно теряешь сделку.</h2>
+          <p>Ты делаешь много: посты, рилсы, обучения, встречи. А прорыва нет. Один вечер — и ты поймёшь, почему. Конкретные инструменты. Разбор твоих ситуаций. Без воды.</p>
+        </div>
+
+        <div class="final-side">
+          <a class="button" href="#signup" data-cta="final">Забронировать место за 990 ₽</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">Онлайн мастер-класс «Прорыв в продажах»</div>
+  </footer>
+
+  <div class="modal" id="signup" role="dialog" aria-modal="true" aria-labelledby="form-title">
+    <div class="modal-card">
+      <button class="modal-close" type="button" aria-label="Закрыть анкету">×</button>
+      <p class="section-label">Перед оплатой</p>
+      <h2 id="form-title">Заполни анкету</h2>
+      <p class="modal-intro">Оставь контакты, чтобы мы могли связаться с тобой по мастер-классу. После заполнения ты перейдёшь к оплате.</p>
+
+      <form id="signup-form">
+        <div class="form-grid">
+          <div class="field">
+            <label for="surname">Фамилия</label>
+            <input id="surname" name="surname" type="text" autocomplete="family-name" required>
+          </div>
+          <div class="field">
+            <label for="name">Имя</label>
+            <input id="name" name="name" type="text" autocomplete="given-name" required>
+          </div>
+          <div class="field">
+            <label for="telegram">Telegram</label>
+            <input id="telegram" name="telegram" type="text" placeholder="@username" autocomplete="username" required>
+          </div>
+          <div class="field">
+            <label for="phone">Номер телефона</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+          </div>
+          <div class="field full">
+            <label for="email">Почта</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+        </div>
+
+        <p class="form-note">Нажимая кнопку, ты переходишь на защищённую страницу оплаты Robokassa. Данные анкеты сохраняются в браузере перед переходом.</p>
+        <p class="form-error" id="form-error" role="alert"></p>
+        <button class="button" type="submit">Перейти к оплате 990 ₽</button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const modal = document.getElementById('signup');
+      const form = document.getElementById('signup-form');
+      const closeButton = document.querySelector('.modal-close');
+      const error = document.getElementById('form-error');
+      const menuToggle = document.querySelector('.menu-toggle');
+      const nav = document.getElementById('main-nav');
+      const paymentUrl = 'https://auth.robokassa.ru/merchant/Invoice/Gthwg6JxQ024Bkfd5rc4BA';
+      let lastFocusedElement = null;
+
+      function openModal(event) {
+        if (event) event.preventDefault();
+        lastFocusedElement = document.activeElement;
+        modal.classList.add('is-open');
+        document.body.style.overflow = 'hidden';
+        document.getElementById('surname').focus();
+      }
+
+      function closeModal() {
+        modal.classList.remove('is-open');
+        document.body.style.overflow = '';
+        if (lastFocusedElement) lastFocusedElement.focus();
+      }
+
+      document.querySelectorAll('[data-cta]').forEach(function (link) {
+        link.addEventListener('click', openModal);
+      });
+
+      closeButton.addEventListener('click', closeModal);
+
+      modal.addEventListener('click', function (event) {
+        if (event.target === modal) closeModal();
+      });
+
+      menuToggle.addEventListener('click', function () {
+        const isOpen = nav.classList.toggle('is-open');
+        menuToggle.setAttribute('aria-expanded', String(isOpen));
+        menuToggle.setAttribute('aria-label', isOpen ? 'Закрыть меню' : 'Открыть меню');
+      });
+
+      nav.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () {
+          nav.classList.remove('is-open');
+          menuToggle.setAttribute('aria-expanded', 'false');
+          menuToggle.setAttribute('aria-label', 'Открыть меню');
+        });
+      });
+
+      document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape') {
+          if (modal.classList.contains('is-open')) closeModal();
+
+          if (nav.classList.contains('is-open')) {
+            nav.classList.remove('is-open');
+            menuToggle.setAttribute('aria-expanded', 'false');
+            menuToggle.setAttribute('aria-label', 'Открыть меню');
+            menuToggle.focus();
+          }
+        }
+      });
+
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+        error.textContent = '';
+
+        if (!form.checkValidity()) {
+          error.textContent = 'Проверь заполнение всех полей.';
+          form.reportValidity();
+          return;
+        }
+
+        const data = Object.fromEntries(new FormData(form).entries());
+        data.createdAt = new Date().toISOString();
+
+        try {
+          localStorage.setItem('sales_masterclass_lead', JSON.stringify(data));
+        } catch (storageError) {
+          error.textContent = 'Не удалось сохранить данные. Попробуй ещё раз.';
+          return;
+        }
+
+        window.location.href = paymentUrl;
+      });
+    })();
+  </script>
+</body>
+</html>
